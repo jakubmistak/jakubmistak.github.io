@@ -1,260 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research - Jakub Miśtak</title>
-
-    <!-- Icon fonts (same as About page) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Research | Jakub Miśtak</title>
+  <meta name="description" content="Research by Jakub Miśtak: financial conditions, monetary policy spillovers, supply chain networks and synthetic controls.">
+  <link rel="canonical" href="https://jakubmistak.github.io/research.html">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research | Jakub Miśtak">
+  <meta property="og:url" content="https://jakubmistak.github.io/research.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b807c'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EJM%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="34338E05-2632-4854-8E92-4956DE6AB9.jpeg51.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="research">
-    <!-- Header is globally hidden in your CSS -->
-    <header>
-        <div class="container">
-            <h1>
-                <a href="index.html" target="_self" style="color: inherit; text-decoration: none;">
-                    Jakub Miśtak
-                </a>
-            </h1>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Jakub Miśtak</a>
+      <nav id="mainNav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">About</a></li>
+          <li><a href="research.html" class="active" aria-current="page">Research</a></li>
+          <li><a href="policy-work.html">Policy Work</a></li>
+          <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="page-title"><span class="bar"></span><h1>Research</h1></div>
+
+    <section class="section">
+      <div class="section-head"><h2>Working papers</h2></div>
+
+      <article class="entry" id="scm">
+        <div class="entry-year">2026</div>
+        <div>
+          <h3 class="entry-title">Synthetic Controls Meet Lucas! Unifying Causal Effects and Structural Decompositions</h3>
+          <p class="entry-meta">with Luis Herrera and Emiliano Toni</p>
+          <p class="entry-meta"><em>ECB Working Paper Series No. 3313</em></p>
+          <div class="entry-links">
+            <button type="button" class="toggle" data-target="#scm-abstract" aria-expanded="false" aria-controls="scm-abstract">Abstract</button>
+            <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf?c75a157bf19f6458fc2980ee71caf44e" target="_blank" rel="noopener">ECB working paper</a>
+          </div>
+          <div id="scm-abstract" class="abstract">This paper merges two large literatures in macroeconomics, Synthetic Control Method (SCM) and Dynamic Stochastic General Equilibrium (DSGE) models, into a single framework. SCM effectively estimates causal treatment effects but lacks insights into underlying economic mechanisms, and it does not offer a framework for policy analysis: its estimated effect is a reduced-form object that shifts with the policy regime, leaving it exposed to the Lucas critique. By integrating SCM outcomes into a micro-founded DSGE framework, representing the treatment as an observable event that loads on the model's structural shocks, we identify the transmission channels underlying the SCM-estimated treatment effects and enhance structural interpretation. Our approach recovers policy-invariant structural primitives rather than the regime-dependent gap, enabling counterfactual policy analysis that is robust to the Lucas critique. It thereby unites the empirical transparency of synthetic controls with the structural discipline of DSGE models - two complementary literatures that have long developed in isolation.</div>
         </div>
-    </header>
+      </article>
 
-<nav id="mainNav">
-  <div class="container nav-inner">
-          <!-- Hamburger button (shown only on mobile) -->
-    <button class="nav-toggle" aria-label="Toggle navigation">
-      <span></span><span></span><span></span>
-    </button>
-      <div class="site-name">
-      <a href="index.html">Jakub Miśtak</a>
-    </div>
-
-    <!-- Navigation links -->
-    <ul class="nav-links">
-    <li><a href="index.html">About</a></li>
-    <li><a href="research.html" class="active">Research</a></li>
-    <li><a href="policy-work.html">Policy Work</a></li>
-    <li><a href="cv.html">CV</a></li>
-    </ul>
-
-    <!-- Theme dropdown (gear icon) -->
-    <div class="theme-dropdown">
-      <button class="theme-toggle" onclick="toggleDropdown()" id="themeToggle">
-        <span id="themeIcon">⚙</span>
-      </button>
-      <div class="theme-menu" id="themeMenu">
-        <button onclick="setTheme('light')" class="theme-option">
-          <span>☀</span> Light
-        </button>
-        <button onclick="setTheme('dark')" class="theme-option">
-          <span>☽</span> Dark
-        </button>
-        <button onclick="setTheme('auto')" class="theme-option">
-          <span>⚙</span> Auto
-        </button>
-      </div>
-    </div>
-  </div>
-</nav>
-
-    <main>
-        <div class="container research-page">
-
-            <!-- JOURNAL ARTICLES CARD -->
-            <section class="section-card">
-                <h1 class="section-title">Journal Articles</h1>
-                <div class="section-underline"></div>
-
-        <article class="pub-entry">
-          <div class="pub-title">
-            Supply Chain Networks, Trade and the Brexit Deal: A General Equilibrium Analysis
+      <article class="entry" id="fci">
+        <div class="entry-year">2026</div>
+        <div>
+          <h3 class="entry-title">Looser, Tighter, Clearer: A New Financial Conditions Index for the Euro Area</h3>
+          <p class="entry-meta">with Tilman Bletzinger and Giulia Martorana</p>
+          <p class="entry-meta"><em>ECB Working Paper Series No. 3193</em></p>
+          <div class="entry-links">
+            <button type="button" class="toggle" data-target="#fci-abstract" aria-expanded="false" aria-controls="fci-abstract">Abstract</button>
+            <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3193~9db57822d4.en.pdf?0c6e5b6221b3483b2e93f972f46a8966" target="_blank" rel="noopener">ECB working paper</a>
+            <a href="https://giulia-martorana.github.io/" target="_blank" rel="noopener">Data</a>
+            <a href="policy-work.html">Economic Bulletin Box</a>
           </div>
-          <div class="pub-authors">
-            with Aida Garcia-Lazaro and F. Gulcin Ozkan
-          </div>
-          <div class="pub-venue">
-            <em>Journal of Economic Dynamics and Control (2021)</em>
-          </div>
-        
-          <!-- ROW WITH THE TWO PILLS ONLY -->
-          <div class="pub-links">
-            <!-- Abstract button -->
-            <button type="button"
-                    class="pub-label js-abstract-toggle"
-                    data-target="#brexit-abstract">
-              <i class="far fa-file-alt"></i>
-              Abstract
-            </button>
-        
-            <!-- Journal version link -->
-            <a class="pub-label"
-               href="https://doi.org/10.1016/j.jedc.2021.104254"
-               target="_blank" rel="noopener">
-              <i class="fas fa-link"></i>
-              Journal version
-            </a>
-          </div>
-        
-          <!-- ABSTRACT TEXT (completely OUTSIDE pub-links) -->
-          <div id="brexit-abstract" class="pub-abstract">
-            We develop a multi-country general equilibrium model featuring (i) migration flows across borders;
-            (ii) explicit supply chain networks both across sectors and across countries; (iii) services sector
-            with a significant role in both production and trade; and (iv) a separate banking sector. We then
-            carefully calibrate this model to the UK’s withdrawal from the EU, guided by the terms specified in
-            the Trade and Cooperation Agreement (TCA), signed in December 2020. We find that supply networks
-            aggravate the losses from trade disintegration significantly, raising the cost of Brexit, even in
-            the absence of tariffs. We also quantify the effects of trade liberalisation between the UK and the
-            third countries, revealing gains, yet, only at a fraction of the losses from the new frictions to
-            the UK-EU trade. Importantly, losses from the UK's exit from the EU are not shared equally and fall
-            disproportionately on low-skilled households.
-          </div>
-        </article>
-            </section>
-
-<section class="section-card">
-  <h1 class="section-title">Working Papers</h1>
-  <div class="section-underline"></div>
-
-              <article class="pub-entry">
-    <div class="pub-title">
-      Synthetic Controls Meet Lucas! Unifying Causal Effects and Structural Decompositions
-    </div>
-    <div class="pub-authors">
-      with Luis Herrera and Emiliano Toni
-    </div>
-    <div class="pub-venue">
-      <em>ECB Working Paper Series (2026)</em>
-    </div>
-
-    <div class="pub-links">
-      <!-- Abstract toggle -->
-      <button type="button"
-              class="pub-label js-abstract-toggle"
-              data-target="#spillovers-abstract">
-        <i class="far fa-file-alt"></i>
-        Abstract
-      </button>
-
-      <!-- Link to ECB working paper PDF -->
-      <a class="pub-label"
-         href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf?c75a157bf19f6458fc2980ee71caf44e"
-         target="_blank" rel="noopener">
-        <i class="fas fa-link"></i>
-        ECB working paper
-      </a>
-
-    </div>
-
-    <!-- Hidden abstract text -->
-    <div id="spillovers-abstract" class="pub-abstract">
-This paper merges two large literatures in macroeconomics, Synthetic Control Method (SCM) and Dynamic Stochastic General Equilibrium (DSGE) models, into a single framework. SCM effectively estimates causal treatment effects but lacks insights into underlying economic mechanisms, and it does not offer a framework for policy analysis: its estimated effect is a reduced-form object that shifts with the policy regime, leaving it exposed to the Lucas critique. By integrating SCM outcomes into a micro-founded DSGE framework, representing the treatment as an observable event that loads on the model's structural shocks, we identify the transmission channels underlying the SCM-estimated treatment effects and enhance structural interpretation. Our approach recovers policy-invariant structural primitives rather than the regime-dependent gap, enabling counterfactual policy analysis that is robust to the Lucas critique. It thereby unites the empirical transparency of synthetic controls with the structural discipline of DSGE models - two complementary literatures that have long developed in isolation.
-    </div>
-  </article>
-
-            
-  <article class="pub-entry">
-    <div class="pub-title">
-      Looser, Tighter, Clearer: A New Financial Conditions Index for the Euro Area
-    </div>
-    <div class="pub-authors">
-      with Tilman Bletzinger and Giulia Martorana
-    </div>
-    <div class="pub-venue">
-      <em>ECB Working Paper Series (2026)</em>
-    </div>
-
-    <div class="pub-links">
-      <!-- Abstract toggle -->
-      <button type="button"
-              class="pub-label js-abstract-toggle"
-              data-target="#fci-abstract">
-        <i class="far fa-file-alt"></i>
-        Abstract
-      </button>
-
-      <!-- Link to ECB working paper PDF -->
-      <a class="pub-label"
-         href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3193~9db57822d4.en.pdf?0c6e5b6221b3483b2e93f972f46a8966"
-         target="_blank" rel="noopener">
-        <i class="fas fa-link"></i>
-        ECB working paper
-      </a>
-
-      <a class="pub-label"
-         href="https://giulia-martorana.github.io/"
-         target="_blank" rel="noopener">
-        <i class="fas fa-link"></i>
-       Data
-      </a>
-            </div>
-
-    <!-- Hidden abstract text -->
-    <div id="fci-abstract" class="pub-abstract">
-    Financial Conditions Indices (FCIs) are a widely used tool for assessing the broader monetary policy stance beyond the central bank’s direct control. This paper presents a novel vector autoregressive (VAR) model that includes key macroeconomic variables and maps financial variables into a single index, named Macro-Finance FCI. The VAR coefficients and the FCI weights are estimated jointly in one step, ensuring a model-consistent macro-finance feedback. The model-implied long-run mean of the index provides a neutral benchmark to which financial conditions converge when inflation is at target and output is at potential. For the euro area, the proposed FCI incorporates nine asset prices - including risk-free rates, sovereign spreads, risk assets, and the exchange rate - and assigns a dominant role to nominal interest rates. It outperforms existing indices in out-of-sample forecasts of inflation and output. A structural identification of supply, demand, and financial shocks indicates that financial conditions require up to one year to transmit to the real economy and almost up to two years to inflation.
-    </div>
-  </article>
-
-          <article class="pub-entry">
-    <div class="pub-title">
-      Asymmetric Monetary Policy Spillovers: The Role of Supply Chains, Credit Networks and Fear of Floating
-    </div>
-    <div class="pub-authors">
-      with F. Gulcin Ozkan
-    </div>
-    <div class="pub-venue">
-      <em>ECB Working Paper Series (2024), Review of Economic Dynamics (R&R)</em>
-    </div>
-
-    <div class="pub-links">
-      <!-- Abstract toggle -->
-      <button type="button"
-              class="pub-label js-abstract-toggle"
-              data-target="#spillovers-abstract">
-        <i class="far fa-file-alt"></i>
-        Abstract
-      </button>
-
-      <!-- Link to ECB working paper PDF -->
-      <a class="pub-label"
-         href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2995~9e6ef7a352.en.pdf"
-         target="_blank" rel="noopener">
-        <i class="fas fa-link"></i>
-        ECB working paper
-      </a>
-
-              <!-- Link to Media coverage -->
-      <a class="pub-label"
-         href="https://www.centralbanking.com/central-banks/monetary-policy/7962608/ecb-paper-finds-asymmetric-spillover-from-us-monetary-policy"
-         target="_blank" rel="noopener">
-        <i class="fas fa-link"></i>
-        Media coverage
-      </a>
-
-    </div>
-
-    <!-- Hidden abstract text -->
-    <div id="spillovers-abstract" class="pub-abstract">
-This paper studies asymmetries in the global spillovers of US monetary policy across tightening and easing episodes. Local projections using identified US monetary policy shocks, separated into tightenings and easings, show that rate hikes depress output substantially more than equal-sized cuts stimulate it—both in the US and, more starkly, across twenty emerging market economies. To account for these findings, we develop a nonlinear three-country model comprising the US, an emerging-market bloc, and the rest of the world, in which occasionally binding bank balance-sheet constraints interact with trade in intermediate inputs and a cross-border credit network. We estimate four nested specifications using Bayesian methods. The estimated model reproduces both asymmetries: a US tightening lowers US output by about twice as much as an equal-sized easing raises it, and it is the credit network that transmits the contraction-but not the expansion-to emerging markets, a spillover that the fear of floating amplifies more than fourfold. This asymmetry also extends to balance-sheet policy: quantitative tightening contracts activity, whereas equal-sized easing has essentially no effect. Transmission is state-dependent as well: under a trade shock in the spirit of the February 2026 universal import tariffs, which pushes emerging-market banks against their constraint, US easing regains potency abroad.
-      shocks.
-    </div>
-  </article>
-</section>
-        
+          <div id="fci-abstract" class="abstract">Financial Conditions Indices (FCIs) are a widely used tool for assessing the broader monetary policy stance beyond the central bank’s direct control. This paper presents a novel vector autoregressive (VAR) model that includes key macroeconomic variables and maps financial variables into a single index, named Macro-Finance FCI. The VAR coefficients and the FCI weights are estimated jointly in one step, ensuring a model-consistent macro-finance feedback. The model-implied long-run mean of the index provides a neutral benchmark to which financial conditions converge when inflation is at target and output is at potential. For the euro area, the proposed FCI incorporates nine asset prices - including risk-free rates, sovereign spreads, risk assets, and the exchange rate - and assigns a dominant role to nominal interest rates. It outperforms existing indices in out-of-sample forecasts of inflation and output. A structural identification of supply, demand, and financial shocks indicates that financial conditions require up to one year to transmit to the real economy and almost up to two years to inflation.</div>
         </div>
-    </main>
+      </article>
 
-    <footer>
-        <div class="container">
-            <p style="text-align: center;">
-                &copy; <span id="currentYear"></span> Jakub Miśtak. All rights reserved.
-            </p>
+      <article class="entry" id="spillovers">
+        <div class="entry-year">2024</div>
+        <div>
+          <h3 class="entry-title">Asymmetric Monetary Policy Spillovers: The Role of Supply Chains, Credit Networks and Fear of Floating</h3>
+          <p class="entry-meta">with F. Gulcin Ozkan</p>
+          <p class="entry-meta"><em>ECB Working Paper Series No. 2995; Review of Economic Dynamics (R&amp;R)</em></p>
+          <div class="entry-links">
+            <button type="button" class="toggle" data-target="#spill-abstract" aria-expanded="false" aria-controls="spill-abstract">Abstract</button>
+            <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2995~9e6ef7a352.en.pdf" target="_blank" rel="noopener">ECB working paper</a>
+            <a href="https://www.centralbanking.com/central-banks/monetary-policy/7962608/ecb-paper-finds-asymmetric-spillover-from-us-monetary-policy" target="_blank" rel="noopener">Media coverage</a>
+            <a href="policy-work.html">SUERF Policy Brief</a>
+          </div>
+          <div id="spill-abstract" class="abstract">This paper studies asymmetries in the global spillovers of US monetary policy across tightening and easing episodes. Local projections using identified US monetary policy shocks, separated into tightenings and easings, show that rate hikes depress output substantially more than equal-sized cuts stimulate it—both in the US and, more starkly, across twenty emerging market economies. To account for these findings, we develop a nonlinear three-country model comprising the US, an emerging-market bloc, and the rest of the world, in which occasionally binding bank balance-sheet constraints interact with trade in intermediate inputs and a cross-border credit network. We estimate four nested specifications using Bayesian methods. The estimated model reproduces both asymmetries: a US tightening lowers US output by about twice as much as an equal-sized easing raises it, and it is the credit network that transmits the contraction-but not the expansion-to emerging markets, a spillover that the fear of floating amplifies more than fourfold. This asymmetry also extends to balance-sheet policy: quantitative tightening contracts activity, whereas equal-sized easing has essentially no effect. Transmission is state-dependent as well: under a trade shock in the spirit of the February 2026 universal import tariffs, which pushes emerging-market banks against their constraint, US easing regains potency abroad.</div>
         </div>
-    </footer>
+      </article>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="section">
+      <div class="section-head"><h2>Journal articles</h2></div>
+
+      <article class="entry" id="brexit">
+        <div class="entry-year">2021</div>
+        <div>
+          <h3 class="entry-title">Supply Chain Networks, Trade and the Brexit Deal: A General Equilibrium Analysis</h3>
+          <p class="entry-meta">with Aida Garcia-Lazaro and F. Gulcin Ozkan</p>
+          <p class="entry-meta"><em>Journal of Economic Dynamics and Control</em>, Vol. 133, December 2021</p>
+          <div class="entry-links">
+            <button type="button" class="toggle" data-target="#brexit-abstract" aria-expanded="false" aria-controls="brexit-abstract">Abstract</button>
+            <a href="https://doi.org/10.1016/j.jedc.2021.104254" target="_blank" rel="noopener">Journal version</a>
+          </div>
+          <div id="brexit-abstract" class="abstract">We develop a multi-country general equilibrium model featuring (i) migration flows across borders; (ii) explicit supply chain networks both across sectors and across countries; (iii) services sector with a significant role in both production and trade; and (iv) a separate banking sector. We then carefully calibrate this model to the UK’s withdrawal from the EU, guided by the terms specified in the Trade and Cooperation Agreement (TCA), signed in December 2020. We find that supply networks aggravate the losses from trade disintegration significantly, raising the cost of Brexit, even in the absence of tariffs. We also quantify the effects of trade liberalisation between the UK and the third countries, revealing gains, yet, only at a fraction of the losses from the new frictions to the UK-EU trade. Importantly, losses from the UK's exit from the EU are not shared equally and fall disproportionately on low-skilled households.</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Doctoral thesis</h2></div>
+      <article class="entry">
+        <div class="entry-year">2023</div>
+        <div>
+          <h3 class="entry-title">Aggregate Fluctuations in a Trade and Credit Network Economy</h3>
+          <p class="entry-meta">King’s College London. Supervisors: F. Gulcin Ozkan and Francesca Monti</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Presentations</h2></div>
+      <article class="entry"><div class="entry-year">2026</div><div><p class="entry-meta">30th International Conference on Macroeconomic Analysis and International Finance (University of Crete)</p></div></article>
+      <article class="entry"><div class="entry-year">2024</div><div><p class="entry-meta">28th International Conference on Macroeconomic Analysis and International Finance (University of Crete); 55th Money, Macro and Finance Society Conference (University of Manchester)</p></div></article>
+      <article class="entry"><div class="entry-year">2023</div><div><p class="entry-meta">Royal Economic Society PhD Conference (University of Glasgow)</p></div></article>
+      <article class="entry"><div class="entry-year">2022</div><div><p class="entry-meta">53rd Money, Macro and Finance Society Annual Conference (University of Kent)</p></div></article>
+      <article class="entry"><div class="entry-year">2019</div><div><p class="entry-meta">50th Anniversary Conference of the MMF Research Group (LSE)</p></div></article>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Refereeing</h2></div>
+      <article class="entry"><div class="entry-year"></div><div><p class="entry-meta">Economic Modelling; Open Economies Review</p></div></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="currentYear">2026</span> Jakub Miśtak</p>
+      <p>The views expressed on this website are mine and do not necessarily reflect the positions of the ECB or the Eurosystem.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
